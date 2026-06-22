@@ -1,0 +1,9 @@
+# Credentials — never commit
+your-project/workflows/backlink-pages/data/credentials.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/

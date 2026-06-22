@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(workflows/backlink-pages/data/**)",
+      "Write(workflows/backlink-pages/output/**)",
+      "Read(.agents/skills/**)",
+      "Read(.claude/**)",
+      "Read(.codex/**)"
+    ]
+  },
+  "env": {
+    "DEFAULT_PLATFORM": "github",
+    "OUTPUT_ROOT": "workflows/backlink-pages/output",
+    "DATA_ROOT": "workflows/backlink-pages/data"
+  }
+}

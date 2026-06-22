@@ -1,0 +1,33 @@
+[project]
+name = "seo-backlink-page-generator"
+version = "1.0.0"
+description = "Generates and deploys SEO backlink pages to multiple platforms"
+
+[paths]
+data_dir    = "workflows/backlink-pages/data"
+output_dir  = "workflows/backlink-pages/output"
+template    = ".agents/skills/seo-link-page-generator/assets/page-template.html"
+skill_dir   = ".agents/skills/seo-link-page-generator"
+
+[defaults]
+platform         = "github"
+rel_attribute    = "nofollow"
+min_word_count   = 300
+max_word_count   = 600
+max_links        = 3
+min_title_chars  = 50
+max_title_chars  = 60
+min_meta_chars   = 120
+max_meta_chars   = 160
+
+[platforms]
+supported = ["github", "netlify", "vercel", "cloudflare"]
+
+[prompts]
+generate = ".codex/prompts/generate-link-page.md"
+deploy   = ".codex/prompts/deploy-platform.md"
+
+[rules]
+seo      = ".codex/rules/seo-rules.md"
+anchors  = ".agents/skills/seo-link-page-generator/references/anchor-text-rules.md"
+platform = ".agents/skills/seo-link-page-generator/references/platform-rules.md"
